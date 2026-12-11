@@ -64,7 +64,7 @@
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.2",
     "eslint-config-next": "16.5.1",
-    "jsdom": "^30.0.1",
+    "jsdom": "^31.0.1",
     "postcss": "^8.5.34",
     "react-email": "^6.11.19",
     "shadcn": "^4.24.1",
